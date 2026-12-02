@@ -1,0 +1,5 @@
+experiment,augmentation,model,parameters,training time minutes,best validation accuracy,test accuracy,notes
+baseline_no_augmentation,no,baseline,545098,13.03,0.763,0.7519,"Shallow CNN. No augmentation, so it is the reference for the augmentation effect."
+baseline_with_augmentation,yes,baseline,545098,31.78,0.7744,0.7633,"Same baseline CNN with flip, rotation, padded crop, and mild color jitter."
+advanced_with_augmentation,yes,advanced,1175786,35.76,0.8908,0.884,"Mini-VGG with batch norm, dropout, and global average pooling."
+resnet18_transfer,yes,resnet18,11181642,534.88,0.9564,0.9436,ImageNet ResNet-18 fine-tuned at 224x224 with the same optimizer schedule.
